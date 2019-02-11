@@ -13,14 +13,15 @@
 
 ## Istanziare la classe
 
-Una volta inclusa la classe nel progetto, occorre come prima cosa istanziare la classe tramite il costruttore `__construct($filename_csv = '')`:
+Una volta inclusa la classe nel progetto, occorre come prima cosa istanziare la classe tramite il costruttore `__construct($filename_csv = '', $column_delimiter = '')`:
 
 ```php
 $icfw = new ImporterCSVforWP('import_data.csv');
 ```
 
-#### Il costruttore accetta solo 1 parametro:
+#### Il costruttore accetta solo 2 parametri:
 * **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV.
+* **$column_delimiter**: _String_ - Facoltativo. Carattere speciale che delimita i campi di dati.
 > Il file viene ricercato all'interno della sotto-cartella "csv" della classe
 
 ## Eliminare gli spazi prima e dopo da una cella
@@ -33,6 +34,7 @@ $icfw->trimCell();
 > Si consiglia di richiamare questo metodo subito dopo l'instanza della classe stessa.
 
 ## Definire i dati da importare per ogni colonna del file CSV
+Ogni file CSV è costruito secondo una struttura
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
