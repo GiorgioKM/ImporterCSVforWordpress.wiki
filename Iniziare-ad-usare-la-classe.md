@@ -43,6 +43,13 @@ Giacomo; Rodari  ;Ernesto; Via tal dei tali, 133; Roma;06512345;
  Luigi;Girolamo;;Via tal dei tali, 19;Milano;33123456;02345678
 ```
 
+Si richiama il metodo `ruleColumns($args = array(), $start_row = 0)`.
+
+#### `ruleColumns` accetta 2 parametri:
+* **$args**: _Array_ - _Obbligatorio_. Lista di parametri per la definizione di ogni singola colonna.
+* **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati (l'indice di partenza è 0 che è considerato come la 1° riga del file).
+
+
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
 ## Stampare il debug dei dati parsati
