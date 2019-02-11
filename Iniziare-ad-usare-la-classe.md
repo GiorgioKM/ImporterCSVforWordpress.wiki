@@ -34,7 +34,7 @@ $icfw->trimCell();
 > Si consiglia di richiamare questo metodo subito dopo l'instanza della classe stessa.
 
 ## Definire i dati da importare per ogni colonna del file CSV
-Ogni file CSV è costruito secondo una struttura
+Ogni file CSV è costruito secondo una struttura dati più o meno stardard. La classe include un metodo da richiamare per definire delle regole secondo il quale le varie colonne del file devono essere processate
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
