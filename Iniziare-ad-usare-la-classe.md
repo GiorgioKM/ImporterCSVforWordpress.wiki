@@ -49,6 +49,21 @@ Si richiama il metodo `ruleColumns($args = array(), $start_row = 0)`.
 * **$args**: _Array_ - _Obbligatorio_. Lista di parametri per la definizione di ogni singola colonna.
 * **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati (l'indice di partenza è 0 che è considerato come la 1° riga del file).
 
+Quindi come da esempio di file CSV, si può scrivere:
+```php
+$args = array(
+	'nome' => 1,
+	'cognome' => array(
+		'col' => array(2,3),
+	),
+	'indirizzo' => 4,
+	'citta' => 5,
+	'telefono_1' => 6,
+	'telefono_2' => 7,
+);
+
+$icfw->ruleColumns($args, 1);
+```
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
