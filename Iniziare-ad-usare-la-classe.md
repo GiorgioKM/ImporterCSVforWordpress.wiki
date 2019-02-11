@@ -1,13 +1,13 @@
 #### Sommario
 :arrow_right: [Istanziare la classe](#istanziare-la-classe)
 
-:arrow_right: [Eliminare gli spazi prima e dopo da una cella](#)
+:arrow_right: [Eliminare gli spazi prima e dopo da una cella](#eliminare-gli-spazi-prima-e-dopo-da-una-cella)
 
-:arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#)
+:arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
-:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella della colonna](#)
+:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella della colonna](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-della-colonna)
 
-:arrow_right: [Stampare il debug dei dati parsati](#)
+:arrow_right: [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
 ***
 
