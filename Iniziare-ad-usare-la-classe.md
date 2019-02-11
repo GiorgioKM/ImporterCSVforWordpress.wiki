@@ -3,7 +3,7 @@
 
 :arrow_right: [Eliminare gli spazi prima e dopo da una cella](#)
 
-:arrow_right: [Definire i dati da importare per ogni colonna del file CSV.](#)
+:arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#)
 
 :arrow_right: [Filtro per la singola cella della colonna](#)
 
@@ -22,3 +22,11 @@ $icfw = new ImporterCSVforWP('import_data.csv');
 #### Il costruttore accetta solo 1 parametro:
 * **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV.
 > Il file viene ricercato all'interno della sotto-cartella "csv" della classe
+
+## Eliminare gli spazi prima e dopo da una cella
+
+## Definire i dati da importare per ogni colonna del file CSV
+
+## Filtro per la singola cella della colonna
+
+## Stampare il debug dei dati parsati
