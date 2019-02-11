@@ -65,6 +65,43 @@ $args = array(
 $icfw->ruleColumns($args, 1);
 ```
 
+Il risultato sarà il seguente:
+```php
+Array
+(
+    [0] => Array
+        (
+            [nome] => Giacomo
+            [cognome] => Array
+                (
+                    [0] => Rodari
+                    [1] => Ernesto
+                )
+
+            [indirizzo] => Via tal dei tali, 133
+            [citta] => Roma
+            [telefono_1] => 06512345
+            [telefono_2] => 
+        )
+
+    [1] => Array
+        (
+            [nome] => Luigi
+            [cognome] => Array
+                (
+                    [0] => Girolamo
+                    [1] => 
+                )
+
+            [indirizzo] => Via tal dei tali, 19
+            [citta] => Milano
+            [telefono_1] => 33123456
+            [telefono_2] => 02345678
+        )
+
+)
+```
+
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
 ## Stampare il debug dei dati parsati
