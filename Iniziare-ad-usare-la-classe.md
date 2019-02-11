@@ -5,7 +5,7 @@
 
 :arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#)
 
-:arrow_right: [Filtro per la singola cella della colonna](#)
+:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella della colonna](#)
 
 :arrow_right: [Stampare il debug dei dati parsati](#)
 
@@ -27,6 +27,6 @@ $icfw = new ImporterCSVforWP('import_data.csv');
 
 ## Definire i dati da importare per ogni colonna del file CSV
 
-## Filtro per la singola cella della colonna
+## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
 ## Stampare il debug dei dati parsati
