@@ -19,5 +19,5 @@ Una volta inclusa la classe nel progetto, occorre come prima cosa istanziare la 
 $icfw = new ImporterCSVforWP('import_data.csv');
 ```
 
-#### Il costruttore accetta solo 1 parametri:
-* **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV.
+#### Il costruttore accetta solo 1 parametro:
+* **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV. (Il file viene ricercato all'interno della sotto-cartella "csv" della classe)
