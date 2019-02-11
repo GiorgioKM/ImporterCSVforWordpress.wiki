@@ -20,4 +20,5 @@ $icfw = new ImporterCSVforWP('import_data.csv');
 ```
 
 #### Il costruttore accetta solo 1 parametro:
-* **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV. (Il file viene ricercato all'interno della sotto-cartella "csv" della classe)
+* **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV.
+> Il file viene ricercato all'interno della sotto-cartella "csv" della classe
