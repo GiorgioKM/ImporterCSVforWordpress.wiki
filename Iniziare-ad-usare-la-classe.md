@@ -21,7 +21,7 @@ $icfw = new ImporterCSVforWP('import_data.csv');
 
 #### Il costruttore accetta solo 2 parametri:
 * **$filename_csv**: _String_ - _Obbligatorio_. Il nome del file utilizzato per l'importazione dei dati CSV.
-* **$column_delimiter**: _String_ - Facoltativo. Carattere speciale che delimita i campi di dati.
+* **$column_delimiter**: _String_ - Facoltativo. Carattere speciale che delimita i campi di dati. Come predefinito è utilizzato il carattere ';'
 > Il file viene ricercato all'interno della sotto-cartella "csv" della classe
 
 ## Eliminare gli spazi prima e dopo da una cella
