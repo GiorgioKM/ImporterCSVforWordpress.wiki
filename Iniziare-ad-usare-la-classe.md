@@ -36,11 +36,11 @@ $icfw->trimCell();
 ## Definire i dati da importare per ogni colonna del file CSV
 Ogni file CSV è costruito secondo una struttura dati più o meno stardard. La classe include un metodo da richiamare per definire delle regole secondo il quale le varie colonne del file devono essere processate.
 
-Si richiama il metodo `ruleColumns($args = array(), $start_row = 0)`.
+Si richiama il metodo `ruleColumns($args = array(), $start_row = 1)`.
 
 #### `ruleColumns` accetta 2 parametri:
 * **$args**: _Array_ - _Obbligatorio_. Lista di parametri per la definizione di ogni singola colonna.
-* **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati (l'indice di partenza è 0 che è considerato come la 1° riga del file).
+* **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati.
 
 Supponendo che il file in questione contenga le seguenti informazioni:
 ```csv
@@ -63,7 +63,7 @@ $args = array(
 	'telefono_2' => 7,
 );
 
-$icfw->ruleColumns($args, 1);
+$icfw->ruleColumns($args, 2);
 ```
 
 Il risultato sarà il seguente:
@@ -121,6 +121,58 @@ Array
 > È possibile raggruppare più colonne insieme o separare ogni stringa trovata nella cella con un carattere di separazione.
 
 Altro esempio:
+```csv
+Titolo #1;2001;Attore #1, Attore #2, Attore #3;Thriller
+Titolo #2;2012;Attore #4, Attore #5;Drammatico
+```
+
+```php
+$args = array(
+	'titolo' => 1,
+	'anno' => 2,
+	'cast' => array(
+		'col' => 3,
+		'cell_separator' => ',',
+	),
+	'genere' => 4,
+);
+
+$icfw->ruleColumns($args);
+```
+
+Il risultato sarà il seguente:
+```php
+Array
+(
+    [0] => Array
+        (
+            [titolo] => Titolo #1
+            [anno] => 2001
+            [cast] => Array
+                (
+                    [0] => Attore #1
+                    [1] => Attore #2
+                    [2] => Attore #3
+                )
+
+            [genere] => Thriller
+        )
+
+    [1] => Array
+        (
+            [titolo] => Titolo #2
+            [anno] => 2012
+            [cast] => Array
+                (
+                    [0] => Attore #4
+                    [1] => Attore #5
+                )
+
+            [genere] => Drammatico
+        )
+
+)
+```
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
