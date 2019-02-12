@@ -34,6 +34,7 @@ $icfw->trimCell();
 > Si consiglia di richiamare questo metodo subito dopo l'instanza della classe stessa.
 
 ## Definire i dati da importare per ogni colonna del file CSV
+
 Ogni file CSV è costruito secondo una struttura dati più o meno stardard. La classe include un metodo da richiamare per definire delle regole secondo il quale le varie colonne del file devono essere processate.
 
 Si richiama il metodo `ruleColumns($args = array(), $start_row = 1)`.
@@ -175,5 +176,24 @@ Array
 ```
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
+
+La classe prevede un filtro che permette di avere un controllo più completo sui valori ritornati da ogni singola cella e modificare i dati ulteriormente a proprio piacimento.
+
+Per eseguire il filtro, richiamare il seguente metodo di Wordpress:
+```php
+add_filter('icfw_filter_cell', function($cell_values, $column_name) {
+	...
+	codice aggiuntivo
+	...
+	
+	return $cell_values;
+}, 10, 2);
+```
+
+Questo filtro viene applicato solo alla fine, dopo che la classe ha già sistemato i dati.
+
+#### Il filtro accetta solo 2 parametri:
+* **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
+* **$column_name**: _String_ - Il nome della colonna definito inizialmente con il metodo `ruleColumns`
 
 ## Stampare il debug dei dati parsati
