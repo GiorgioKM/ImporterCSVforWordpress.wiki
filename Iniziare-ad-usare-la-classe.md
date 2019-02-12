@@ -67,6 +67,8 @@ $args = array(
 $icfw->ruleColumns($args, 2);
 ```
 
+> _'citta' => 5,_ La chiave è il nome della colonna che si vuole nominare, eventualmente anche per operazioni successive; Il valore è la colonna da cui ottenere il dato dal file CSV
+
 Il risultato sarà il seguente:
 ```php
 Array
