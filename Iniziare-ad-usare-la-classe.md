@@ -198,4 +198,41 @@ Questo filtro viene applicato solo alla fine, dopo che la classe ha già sistema
 * **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
 * **$column_name**: _String_ - Il nome della colonna definito inizialmente con il metodo `ruleColumns`
 
+Facendo riferimento all'ultimo esempio. Se vogliamo per esempio raggruppare tutti i valori del cast in un unica cella. Si può procedere così:
+
+```php
+add_filter('icfw_filter_cell', function($cell_values, $column_name) {
+	if ($column_name == 'cast')
+		return implode(', ', $cell_values);
+	
+	return $cell_values;
+}, 10, 2);
+```
+
+Il risultato sarà il seguente:
+
+```php
+Array
+(
+    [0] => Array
+        (
+            [titolo] => Titolo #1
+            [anno] => 2001
+            [cast] => Attore #1, Attore #2, Attore #3
+            [genere] => Thriller
+        )
+
+    [1] => Array
+        (
+            [titolo] => Titolo #2
+            [anno] => 2012
+            [cast] => Attore #4, Attore #5
+            [genere] => Drammatico
+        )
+
+)
+```
+
 ## Stampare il debug dei dati parsati
+
+Per un controllo dei dati appena parsati, si può utilizzare il metodo `$icfw->debugData()` per stampare i dati a video.
