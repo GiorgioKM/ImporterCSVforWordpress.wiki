@@ -36,20 +36,21 @@ $icfw->trimCell();
 ## Definire i dati da importare per ogni colonna del file CSV
 Ogni file CSV è costruito secondo una struttura dati più o meno stardard. La classe include un metodo da richiamare per definire delle regole secondo il quale le varie colonne del file devono essere processate.
 
-Supponendo che il file in questione contenga le seguenti informazioni:
-```csv
-NOME;COGNOME;COGNOME 2;INDIRIZZO;CITTA;TEL1;TEL2
-Giacomo; Rodari  ;Ernesto; Via tal dei tali, 133; Roma;06512345;
- Luigi;Girolamo;;Via tal dei tali, 19;Milano;33123456;02345678
-```
-
 Si richiama il metodo `ruleColumns($args = array(), $start_row = 0)`.
 
 #### `ruleColumns` accetta 2 parametri:
 * **$args**: _Array_ - _Obbligatorio_. Lista di parametri per la definizione di ogni singola colonna.
 * **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati (l'indice di partenza è 0 che è considerato come la 1° riga del file).
 
-Quindi come da esempio di file CSV, si può scrivere:
+Supponendo che il file in questione contenga le seguenti informazioni:
+```csv
+NOME;COGNOME;COGNOME 2;INDIRIZZO;CITTA;TEL1;TEL2
+Giacomo; Rodari  ;Ernesto; Via tal dei tali, 133; Roma;06512345;
+ Luigi;Girolamo;;Via tal dei tali, 19;Milano;33123456;02345678
+Carlo;Rossi;De Bruni;Via tal dei tali, 1;Napoli;1234567;890123456
+```
+
+Si può scrivere:
 ```php
 $args = array(
 	'nome' => 1,
@@ -99,8 +100,27 @@ Array
             [telefono_2] => 02345678
         )
 
+    [2] => Array
+        (
+            [nome] => Carlo
+            [cognome] => Array
+                (
+                    [0] => Rossi
+                    [1] => De Bruni
+                )
+
+            [indirizzo] => Via tal dei tali, 1
+            [citta] => Napoli
+            [telefono_1] => 1234567
+            [telefono_2] => 890123456
+        )
+
 )
 ```
+
+> È possibile raggruppare più colonne insieme o separare ogni stringa trovata nella cella con un carattere di separazione.
+
+Altro esempio:
 
 ## Filtrare tutti i valori ritornati dalla singola cella della colonna
 
