@@ -5,7 +5,7 @@
 
 :arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
-:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella già parsata](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-gia-parsata)
+:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella già parsata](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata)
 
 :arrow_right: [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
