@@ -373,7 +373,7 @@ $icfw->saveDataToPost(array(
 ));
 ```
 
-## Utilizzare il filtro `icfw_filter_save_title` e `icfw_filter_save_content`
+## Utilizzare il filtro icfw_filter_save_title e icfw_filter_save_content
 
 Prima di salvare i dati su database è possibile agire direttamente sul titolo e il contenuto del post. Si può comunque effettuare questa operazione anche tramite il filtro [icfw_filter_cell](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata). Il filtro comunque è necessario prima di poter salvare i dati su database.
 
