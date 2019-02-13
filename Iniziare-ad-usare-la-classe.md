@@ -53,7 +53,7 @@ Giacomo; Rodari  ;Ernesto; Via tal dei tali, 133; Roma;06512345;
 Carlo;Rossi;De Bruni;Via tal dei tali, 1;Napoli;1234567;890123456
 ```
 
-Il primo parametro `$args` del metodo `mapColumns', deve essere strutturato in modo da importare solo le colonne che ci interessano:
+Il primo parametro `$args` del metodo `mapColumns`, deve essere strutturato in modo da importare solo le colonne che ci interessano:
 ```php
 $args = array(
 	'NOME_MAPPA_COLONNA' => NUMERO_COLONNA (partendo da 1 come la prima colonna),
