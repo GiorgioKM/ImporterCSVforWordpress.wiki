@@ -272,7 +272,7 @@ $icfw->saveDataToPost(array(
 	 * seguente array predefinito:
 	 * Array
 	 * (
-	 * 	[post_title] => MAPPATURA_CHIAVE_PRIMA_RIGA
+	 * 	[post_title] => MAPPATURA_CHIAVE_1_RIGA (`mapColumns')
 	 * 	[post_content] => 
 	 * 	[post_status] => draft
 	 * 	[post_type] => post
@@ -281,7 +281,8 @@ $icfw->saveDataToPost(array(
 	 * NB: Vedere il metodo nativo di Wordpress `wp_insert_post` e in particolare il parametro `$postarr`.
 	 */
 	'wp_insert_post' => array(
-		'post_title' => 'title',
+		'post_title' => 'title', // 'title' è la chiave mappata che è stata definita negli `$args`
+		                            del metodo `mapColumns($args = array(), $start_row = 1)`
 		'post_status' => 'publish',
 	),
 	'custom_post_meta' => array(
