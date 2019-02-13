@@ -9,6 +9,8 @@
 
 :arrow_right: [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
+➡️ 
+
 ***
 
 ## Istanziare la classe
