@@ -217,8 +217,7 @@ Questo filtro viene applicato solo alla fine, dopo che la classe ha già parsato
 * **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
 * **$column_name**: _String_ - Il nome della chiave della colonna mappata inizialmente con il metodo `mapColumns`.
 
-Facendo riferimento all'ultimo esempio. Se vogliamo per esempio raggruppare tutti i valori del cast in un unica cella. Si può procedere così:
-
+Facendo riferimento all'ultimo esempio, se vogliamo per esempio unire tutti gli elementi dell'array in una singola stringa. Si può procedere così:
 ```php
 add_filter('icfw_filter_cell', function($cell_values, $column_name) {
 	if ($column_name == 'cast')
