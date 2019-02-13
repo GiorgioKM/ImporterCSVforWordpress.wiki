@@ -54,11 +54,23 @@ Il primo parametro `$args` del metodo `mapColumns', deve essere strutturato in m
 $args = array(
 	'NOME_MAPPA_COLONNA' => NUMERO_COLONNA (partendo da 1 come la prima colonna),
 	...
-	// oppure come sotto array per definire eventuali opzioni per la colonna. È obbligatoria la chiave 'col' seguita dal valore numerico della colonna da ottenere (si possono ottenere anche più colonne, inserendo diversi valori numerici come array).
+	/*
+	 * Oppure come sotto array per definire eventuali opzioni per la colonna.
+	 * È obbligatoria la chiave 'col' seguita dal valore numerico della colonna
+	 * da ottenere.
+	 * Si possono ottenere anche più colonne, inserendo diversi valori numerici come array.
+	 * NB: definendo la chiave come sotto array, il valore finale restituito sarà un array.
+	 */
 	'NOME_MAPPA_COLONNA' => array(
 		'col' => (integer|array),
-		'cell_separator' => 'CARATTERE_DI_SEPARAZIONE', // questa chiave è facoltativa. Permette di suddividere ulteriormente la cella se viene trovato il carattere di separazione definito
+		/*
+		 * La chiave 'cell_separator' è facoltativa. Permette di suddividere
+		 * ulteriormente la cella se viene trovato il carattere di separazione definito.
+		 */
+		'cell_separator' => 'CARATTERE_DI_SEPARAZIONE',
 	),
+	...
+	...
 );
 ```
 
@@ -77,8 +89,6 @@ $args = array(
 
 $icfw->mapColumns($args, 2);
 ```
-
-> _'citta' => 5,_ La chiave è il nome della colonna che si vuole nominare, eventualmente anche per operazioni successive; Il valore è la colonna da cui ottenere il dato dal file CSV
 
 Il risultato sarà il seguente:
 ```php
