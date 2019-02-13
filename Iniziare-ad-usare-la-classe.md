@@ -56,7 +56,7 @@ Carlo;Rossi;De Bruni;Via tal dei tali, 1;Napoli;1234567;890123456
 Il primo parametro `$args` del metodo `mapColumns`, deve essere strutturato in modo da importare solo le colonne che ci interessano:
 ```php
 $args = array(
-	'NOME_MAPPA_COLONNA' => NUMERO_COLONNA (partendo da 1 come la prima colonna),
+	'NOME_MAPPA_COLONNA' => NUMERO_COLONNA (l'indice di partenza della colonna è 1),
 	...
 	/*
 	 * Oppure come sotto array per definire eventuali opzioni per la colonna.
