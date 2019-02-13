@@ -272,15 +272,13 @@ $icfw->saveDataToPost(array(
 	 * seguente array predefinito:
 	 * Array
 	 * (
-	 * 	[post_title] => original_title
+	 * 	[post_title] => MAPPATURA_CHIAVE_PRIMA_RIGA
 	 * 	[post_content] => 
 	 * 	[post_status] => draft
 	 * 	[post_type] => post
 	 * )
-	 * È obbligatoria la chiave 'col' seguita dal valore numerico della colonna
-	 * da ottenere.
-	 * Si possono ottenere anche più colonne, inserendo diversi valori numerici come array.
-	 * NB: definendo la chiave come sotto array, il valore finale restituito sarà un array.
+	 * Altrimenti il formato è lo stesso che si utilizza quando si inserisce un post in Wordpress.
+	 * NB: Vedere il metodo nativo di Wordpress `wp_insert_post` e in particolare il parametro `$postarr`.
 	 */
 	'wp_insert_post' => array(
 		'post_title' => 'title',
