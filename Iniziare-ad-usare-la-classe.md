@@ -281,12 +281,28 @@ $icfw->saveDataToPost(array(
 	 * NB: Vedere il metodo nativo di Wordpress `wp_insert_post` e in particolare il parametro `$postarr`.
 	 */
 	'wp_insert_post' => array(
-		'post_title' => 'title', // 'title' è la chiave mappata che è stata definita negli `$args`
-		                            del metodo `mapColumns($args = array(), $start_row = 1)`
+		'post_title' => 'title', // 'title' è la chiave mappata che è stata definita nell'array `$args`
+		                         //  del metodo `mapColumns`.
 		'post_status' => 'publish',
+		'post_type' => 'films' // 'films' è un custom post type, ma è possibile salvare i dati nel post
+		                       // post nativo di Wordpress.
+		...
 	),
+	/*
+	 * La chiave 'custom_post_meta' è facoltativa. Se non specificata non verranno salvati ulteriori
+	 * post meta.
+	 * Si definisce con `chiave` => `valore`. Dove la chiave è il campo su database chiamato 'meta_key', dove
+	 * salvare il record e il valore è il campo 'meta_value' (tabella 'wp_postmeta').
+	 * Il valore in questo caso sarà sempre la chiave che è stata mappata con il metodo `mapColumns`.
+	 */
 	'custom_post_meta' => array(
 		'original_title_meta' => 'original_title',
+		/*
+		 * Si può definire anche con un sotto array formato sempre da `chiave` => `valore`. Il valore
+		 * funziona sempre come visto sopra.
+		 * In questo caso però il tutto verrà serializzato automaticamente da Wordpress.
+		 * La chiave
+		 */
 		'other_data_meta' => array(
 			'directed' => 'regia',
 			'cast',
