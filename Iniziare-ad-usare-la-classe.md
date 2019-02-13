@@ -211,11 +211,11 @@ add_filter('icfw_filter_cell', function($cell_values, $column_name) {
 }, 10, 2);
 ```
 
-Questo filtro viene applicato solo alla fine, dopo che la classe ha già sistemato i dati.
+Questo filtro viene applicato solo alla fine, dopo che la classe ha già parsato i dati.
 
 #### Il filtro accetta solo 2 parametri:
 * **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
-* **$column_name**: _String_ - Il nome della colonna definito inizialmente con il metodo `mapColumns`
+* **$column_name**: _String_ - Il nome della chiave della colonna mappata inizialmente con il metodo `mapColumns`.
 
 Facendo riferimento all'ultimo esempio. Se vogliamo per esempio raggruppare tutti i valori del cast in un unica cella. Si può procedere così:
 
