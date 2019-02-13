@@ -281,8 +281,8 @@ $icfw->saveDataToPost(array(
 	 * NB: Vedere il metodo nativo di Wordpress `wp_insert_post` e in particolare il parametro `$postarr`.
 	 */
 	'wp_insert_post' => array(
-		'post_title' => 'titolo', // 'title' è la chiave mappata che è stata definita nell'array `$args`
-		                          //  del metodo `mapColumns`.
+		'post_title' => 'titolo', // 'titolo' è la chiave mappata che è stata definita nell'array
+		                          //  `$args` del metodo `mapColumns`.
 		'post_status' => 'publish',
 		'post_type' => 'films' // 'films' è un custom post type, ma è possibile salvare i dati nel post
 		                       // post nativo di Wordpress.
