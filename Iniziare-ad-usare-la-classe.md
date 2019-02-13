@@ -9,7 +9,7 @@
 
 ➡️ [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
-➡️ 
+➡️ [Salvare i dati importati in un post o custom post type di Wordpress](#)
 
 ***
 
@@ -256,3 +256,5 @@ Array
 ## Stampare il debug dei dati parsati
 
 Per un controllo dei dati appena parsati, si può utilizzare il metodo `$icfw->debugData()` per stampare i dati a video.
+
+## Salvare i dati importati in un post o custom post type di Wordpress
