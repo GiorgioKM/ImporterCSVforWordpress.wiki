@@ -5,7 +5,7 @@
 
 ➡️ [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
-➡️ [Utilizzare il filtro `icfw_filter_cell` per far ritornare tutti i valori da una singola cella](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata)
+➡️ [Utilizzare il filtro `icfw_filter_cell` per far ritornare tutti i valori da una singola cella](#utilizzare-il-filtro-icfw_filter_cell-per-far-ritornare-tutti-i-valori-da-una-singola-cella)
 
 ➡️ [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
