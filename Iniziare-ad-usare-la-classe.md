@@ -5,7 +5,7 @@
 
 ➡️ [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
-➡️ [Filtrare tutti i valori ritornati dalla singola cella già parsata](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata)
+➡️ [Utilizzare il filtro `icfw_filter_cell` per far ritornare tutti i valori da una singola cella](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata)
 
 ➡️ [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
@@ -200,7 +200,7 @@ Array
 )
 ```
 
-## Filtrare tutti i valori ritornati dalla singola cella già parsata
+## Utilizzare il filtro icfw_filter_cell per far ritornare tutti i valori da una singola cella
 
 La classe prevede un filtro che permette di avere un controllo più completo sui valori ritornati da ogni singola cella e modificare i dati ulteriormente a proprio piacimento.
 
