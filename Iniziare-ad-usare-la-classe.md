@@ -49,7 +49,20 @@ Giacomo; Rodari  ;Ernesto; Via tal dei tali, 133; Roma;06512345;
 Carlo;Rossi;De Bruni;Via tal dei tali, 1;Napoli;1234567;890123456
 ```
 
-Si può scrivere:
+Il primo parametro `$args` del metodo `mapColumns', deve essere strutturato in modo da importare solo le colonne che ci interessano:
+```php
+$args = array(
+	'NOME_MAPPA_COLONNA' => NUMERO_COLONNA (partendo da 1 come la prima colonna),
+	...
+	// oppure come sotto array per definire eventuali opzioni per la colonna. È obbligatoria la chiave 'col' seguita dal valore numerico della colonna da ottenere (si possono ottenere anche più colonne, inserendo diversi valori numerici come array).
+	'NOME_MAPPA_COLONNA' => array(
+		'col' => (integer|array),
+		'cell_separator' => 'CARATTERE_DI_SEPARAZIONE', // questa chiave è facoltativa. Permette di suddividere ulteriormente la cella se viene trovato il carattere di separazione definito
+	),
+);
+```
+
+Quindi facendo riferimento al CSV di sopra, si può scrivere:
 ```php
 $args = array(
 	'nome' => 1,
