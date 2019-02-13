@@ -1,7 +1,7 @@
 #### Sommario
 ➡️ [Istanziare la classe](#istanziare-la-classe)
 
-➡️ [Eliminare gli spazi prima e dopo da una cella](#eliminare-gli-spazi-prima-e-dopo-da-una-cella)
+➡️ [Eliminare gli spazi prima e dopo dentro una cella](#eliminare-gli-spazi-prima-e-dopo-dentro-una-cella)
 
 ➡️ [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
@@ -28,7 +28,7 @@ $icfw = new ImporterCSVforWP('import_data.csv');
 * **$column_delimiter**: _String_ - Facoltativo. Carattere speciale che delimita i campi di dati. Come predefinito è utilizzato il carattere ';'
 > Il file viene ricercato all'interno della sotto-cartella "csv" della classe
 
-## Eliminare gli spazi prima e dopo da una cella
+## Eliminare gli spazi prima e dopo dentro una cella
 
 Se si vogliono eliminare eventuali spazi prima e dopo dal valore di una qualsiasi cella, è possibile richiamare il metodo:
 
