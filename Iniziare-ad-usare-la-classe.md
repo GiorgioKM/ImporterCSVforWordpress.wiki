@@ -219,7 +219,7 @@ Questo filtro viene applicato solo alla fine, dopo che la classe ha già parsato
 
 #### Il filtro accetta solo 2 parametri:
 * **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
-* **$column_name**: _String_ - Il nome della chiave della colonna mappata inizialmente con il metodo `mapColumns`.
+* **$column_name**: _String_ - Il nome della chiave della colonna mappata inizialmente con il metodo [mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv).
 
 Facendo riferimento all'ultimo esempio, se vogliamo per esempio unire tutti gli elementi dell'array in una singola stringa. Si può procedere così:
 ```php
@@ -274,7 +274,7 @@ $icfw->saveDataToPost(array(
 	 * seguente array predefinito:
 	 * Array
 	 * (
-	 * 	[post_title] => MAPPATURA_CHIAVE_1_RIGA (`mapColumns')
+	 * 	[post_title] => MAPPATURA_CHIAVE_1_RIGA ([mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv))
 	 * 	[post_content] => 
 	 * 	[post_status] => draft
 	 * 	[post_type] => post
@@ -284,7 +284,7 @@ $icfw->saveDataToPost(array(
 	 */
 	'wp_insert_post' => array(
 		'post_title' => 'titolo', // 'titolo' è la chiave mappata che è stata definita nell'array
-		                          //  `$args` del metodo `mapColumns`.
+		                          //  `$args` del metodo [mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv).
 		'post_status' => 'publish',
 		'post_type' => 'films' // 'films' è un custom post type, ma è possibile salvare i dati nel post
 		                       // post nativo di Wordpress.
@@ -295,7 +295,7 @@ $icfw->saveDataToPost(array(
 	 * post meta.
 	 * Si definisce con `chiave` => `valore`. La chiave è il campo su database chiamato 'meta_key', dove
 	 * salvare il record e il valore è il campo 'meta_value' (tabella 'wp_postmeta').
-	 * Il valore in questo caso sarà sempre la chiave che è stata mappata con il metodo `mapColumns`.
+	 * Il valore in questo caso sarà sempre la chiave che è stata mappata con il metodo [mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv).
 	 */
 	'custom_post_meta' => array(
 		'year_meta' => 'anno',
