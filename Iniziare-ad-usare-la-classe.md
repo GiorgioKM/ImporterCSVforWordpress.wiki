@@ -5,7 +5,7 @@
 
 :arrow_right: [Definire i dati da importare per ogni colonna del file CSV](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv)
 
-:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella della colonna](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-della-colonna)
+:arrow_right: [Filtrare tutti i valori ritornati dalla singola cella già parsata](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-gia-parsata)
 
 :arrow_right: [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
@@ -142,7 +142,7 @@ Array
 )
 ```
 
-Invece in quest altro esempio, alcune celle verranno divise ulteriormente:
+Invece in quest'altro esempio, alcune celle verranno divise ulteriormente:
 ```csv
 Titolo #1;2001;Attore #1, Attore #2, Attore #3;Thriller
 Titolo #2;2012;Attore #4, Attore #5;Drammatico
@@ -196,7 +196,7 @@ Array
 )
 ```
 
-## Filtrare tutti i valori ritornati dalla singola cella della colonna
+## Filtrare tutti i valori ritornati dalla singola cella già parsata
 
 La classe prevede un filtro che permette di avere un controllo più completo sui valori ritornati da ogni singola cella e modificare i dati ulteriormente a proprio piacimento.
 
