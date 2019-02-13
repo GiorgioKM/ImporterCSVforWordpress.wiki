@@ -35,13 +35,11 @@ $icfw->trimCell();
 
 ## Definire i dati da importare per ogni colonna del file CSV
 
-Ogni file CSV è costruito secondo una struttura dati più o meno stardard. La classe include un metodo da richiamare per definire delle regole secondo il quale le varie colonne del file devono essere processate.
-
-Si richiama il metodo `ruleColumns($args = array(), $start_row = 1)`.
+Ogni file CSV è costruito secondo una struttura dati più o meno stardard. Per mappare ogni colonna del file CSV si deve utilizzare il metodo `mapColumns($args = array(), $start_row = 1)`.
 
 #### `ruleColumns` accetta 2 parametri:
-* **$args**: _Array_ - _Obbligatorio_. Lista di parametri per la definizione di ogni singola colonna.
-* **$start_row**: _Integer_ - Facoltativo. Da quale riga deve partire l'importo dei dati.
+* **$args**: _Array_ - _Obbligatorio_. Lista di parametri da definire per mappare ogni singola colonna.
+* **$start_row**: _Integer_ - Facoltativo. Il numero di riga da dove iniziare l'importo dei dati dal file CSV.
 
 Supponendo che il file in questione contenga le seguenti informazioni:
 ```csv
