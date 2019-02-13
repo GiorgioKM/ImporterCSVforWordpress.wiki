@@ -11,6 +11,8 @@
 
 ➡️ [Salvare i dati importati in un post o custom post type di Wordpress](#salvare-i-dati-importati-in-un-post-o-custom-post-type-di-wordpress)
 
+➡️ [Utilizzare il filtro `icfw_filter_save_title` e `icfw_filter_save_content`](#)
+
 ***
 
 ## Istanziare la classe
@@ -370,3 +372,5 @@ $icfw->saveDataToPost(array(
 	),
 ));
 ```
+
+## Utilizzare il filtro `icfw_filter_save_title` e `icfw_filter_save_content`
