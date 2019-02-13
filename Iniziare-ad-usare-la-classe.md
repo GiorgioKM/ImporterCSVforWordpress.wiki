@@ -146,7 +146,7 @@ Array
 )
 ```
 
-Invece in quest'altro esempio, alcune celle verranno divise ulteriormente:
+Invece in questo esempio, alcune celle verranno suddivise come array utilizzando la chiave 'cell_separator':
 ```csv
 Titolo #1;2001;Attore #1, Attore #2, Attore #3;Thriller
 Titolo #2;2012;Attore #4, Attore #5;Drammatico
