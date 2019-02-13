@@ -291,7 +291,7 @@ $icfw->saveDataToPost(array(
 	/*
 	 * La chiave 'custom_post_meta' è facoltativa. Se non specificata non verranno salvati ulteriori
 	 * post meta.
-	 * Si definisce con `chiave` => `valore`. Dove la chiave è il campo su database chiamato 'meta_key', dove
+	 * Si definisce con `chiave` => `valore`. La chiave è il campo su database chiamato 'meta_key', dove
 	 * salvare il record e il valore è il campo 'meta_value' (tabella 'wp_postmeta').
 	 * Il valore in questo caso sarà sempre la chiave che è stata mappata con il metodo `mapColumns`.
 	 */
