@@ -274,7 +274,7 @@ $icfw->saveDataToPost(array(
 	 * seguente array predefinito:
 	 * Array
 	 * (
-	 * 	[post_title] => MAPPATURA_CHIAVE_1_RIGA ([mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv))
+	 * 	[post_title] => MAPPATURA_CHIAVE_1_RIGA // vedasi metodo `mapColumns`
 	 * 	[post_content] => 
 	 * 	[post_status] => draft
 	 * 	[post_type] => post
@@ -284,7 +284,7 @@ $icfw->saveDataToPost(array(
 	 */
 	'wp_insert_post' => array(
 		'post_title' => 'titolo', // 'titolo' è la chiave mappata che è stata definita nell'array
-		                          //  `$args` del metodo [mapColumns](#definire-i-dati-da-importare-per-ogni-colonna-del-file-csv).
+		                          //  `$args` del metodo `mapColumns`.
 		'post_status' => 'publish',
 		'post_type' => 'films' // 'films' è un custom post type, ma è possibile salvare i dati nel post
 		                       // post nativo di Wordpress.
