@@ -37,7 +37,7 @@ $icfw->trimCell();
 
 Ogni file CSV è costruito secondo una struttura dati più o meno stardard. Per mappare ogni colonna del file CSV si deve utilizzare il metodo `mapColumns($args = array(), $start_row = 1)`.
 
-#### `ruleColumns` accetta 2 parametri:
+#### `mapColumns` accetta 2 parametri:
 * **$args**: _Array_ - _Obbligatorio_. Lista di parametri da definire per mappare ogni singola colonna.
 * **$start_row**: _Integer_ - Facoltativo. Il numero di riga da dove iniziare l'importo dei dati dal file CSV.
 
@@ -62,7 +62,7 @@ $args = array(
 	'telefono_2' => 7,
 );
 
-$icfw->ruleColumns($args, 2);
+$icfw->mapColumns($args, 2);
 ```
 
 > _'citta' => 5,_ La chiave è il nome della colonna che si vuole nominare, eventualmente anche per operazioni successive; Il valore è la colonna da cui ottenere il dato dal file CSV
@@ -138,7 +138,7 @@ $args = array(
 	'genere' => 4,
 );
 
-$icfw->ruleColumns($args);
+$icfw->mapColumns($args);
 ```
 
 Il risultato sarà il seguente:
@@ -194,7 +194,7 @@ Questo filtro viene applicato solo alla fine, dopo che la classe ha già sistema
 
 #### Il filtro accetta solo 2 parametri:
 * **$cell_values**: _Array_ - Ritorna un array con i valori di ogni singola cella.
-* **$column_name**: _String_ - Il nome della colonna definito inizialmente con il metodo `ruleColumns`
+* **$column_name**: _String_ - Il nome della colonna definito inizialmente con il metodo `mapColumns`
 
 Facendo riferimento all'ultimo esempio. Se vogliamo per esempio raggruppare tutti i valori del cast in un unica cella. Si può procedere così:
 
