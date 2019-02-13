@@ -264,3 +264,36 @@ Una volta che i dati importati dal file CSV ci sembrano corretti, si può proced
 #### `saveDataToPost` accetta 2 parametri:
 * **$args**: _Array_ - _Facoltativo_. Una serie di elementi per costruire il post da inserire all'interno di Wordpress.
 * **$save_to_db**: _Bool_ - Facoltativo. Determina o meno se salvare i dati sul database. Se il valore è falso, stamperà a video un debug sull'operazione da effettuare.
+
+```php
+$icfw->saveDataToPost(array(
+	 /*
+	 * La chiave 'wp_insert_post' è facoltativa. Se non specificata verrà utilizzato il
+	 * seguente array predefinito:
+	 * Array
+	 * (
+	 * 	[post_title] => original_title
+	 * 	[post_content] => 
+	 * 	[post_status] => draft
+	 * 	[post_type] => post
+	 * )
+	 * È obbligatoria la chiave 'col' seguita dal valore numerico della colonna
+	 * da ottenere.
+	 * Si possono ottenere anche più colonne, inserendo diversi valori numerici come array.
+	 * NB: definendo la chiave come sotto array, il valore finale restituito sarà un array.
+	 */
+	'wp_insert_post' => array(
+		'post_title' => 'title',
+		'post_status' => 'publish',
+	),
+	'custom_post_meta' => array(
+		'original_title_meta' => 'original_title',
+		'other_data_meta' => array(
+			'directed' => 'regia',
+			'cast',
+			'genere',
+			'year' => 'anno'
+		),
+	),
+));
+```
