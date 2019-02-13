@@ -258,3 +258,9 @@ Array
 Per un controllo dei dati appena parsati, si può utilizzare il metodo `$icfw->debugData()` per stampare i dati a video.
 
 ## Salvare i dati importati in un post o custom post type di Wordpress
+
+Una volta che i dati importati dal file CSV ci sembrano corretti, si può procedere ad un salvataggio degli stessi sottoforma di post o custom post type e eventuali post meta. Si può utilizzare il metodo `saveDataToPost($args = array(), $save_to_db = false)`.
+
+#### `saveDataToPost` accetta 2 parametri:
+* **$args**: _Array_ - _Facoltativo_. Una serie di elementi per costruire il post da inserire all'interno di Wordpress.
+* **$save_to_db**: _Bool_ - Facoltativo. Determina o meno se salvare i dati sul database. Se il valore è falso, stamperà a video un debug sull'operazione da effettuare.
