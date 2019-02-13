@@ -374,3 +374,17 @@ $icfw->saveDataToPost(array(
 ```
 
 ## Utilizzare il filtro `icfw_filter_save_title` e `icfw_filter_save_content`
+
+Prima di salvare i dati è possibile agire direttamente sul titolo e il contenuto del post. Si può comunque effettuare questa operazione con il filtro [icfw_filter_cell](#filtrare-tutti-i-valori-ritornati-dalla-singola-cella-già-parsata)
+La classe prevede un filtro che permette di avere un controllo più completo sui valori ritornati da ogni singola cella e modificare i dati ulteriormente a proprio piacimento.
+
+Per eseguire il filtro, richiamare il seguente metodo di Wordpress:
+```php
+add_filter('icfw_filter_cell', function($cell_values, $column_name) {
+	...
+	codice aggiuntivo
+	...
+	
+	return $cell_values;
+}, 10, 2);
+```
