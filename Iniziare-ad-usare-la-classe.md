@@ -142,9 +142,7 @@ Array
 )
 ```
 
-> È possibile raggruppare più colonne insieme o separare ogni stringa trovata nella cella con un carattere di separazione.
-
-Altro esempio:
+Invece in quest altro esempio, alcune celle verranno divise ulteriormente:
 ```csv
 Titolo #1;2001;Attore #1, Attore #2, Attore #3;Thriller
 Titolo #2;2012;Attore #4, Attore #5;Drammatico
