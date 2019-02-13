@@ -9,7 +9,7 @@
 
 ➡️ [Stampare il debug dei dati parsati](#stampare-il-debug-dei-dati-parsati)
 
-➡️ [Salvare i dati importati in un post o custom post type di Wordpress](#)
+➡️ [Salvare i dati importati in un post o custom post type di Wordpress](#salvare-i-dati-importati-in-un-post-o-custom-post-type-di-wordpress)
 
 ***
 
