@@ -281,8 +281,8 @@ $icfw->saveDataToPost(array(
 	 * NB: Vedere il metodo nativo di Wordpress `wp_insert_post` e in particolare il parametro `$postarr`.
 	 */
 	'wp_insert_post' => array(
-		'post_title' => 'title', // 'title' è la chiave mappata che è stata definita nell'array `$args`
-		                         //  del metodo `mapColumns`.
+		'post_title' => 'titolo', // 'title' è la chiave mappata che è stata definita nell'array `$args`
+		                          //  del metodo `mapColumns`.
 		'post_status' => 'publish',
 		'post_type' => 'films' // 'films' è un custom post type, ma è possibile salvare i dati nel post
 		                       // post nativo di Wordpress.
@@ -296,18 +296,76 @@ $icfw->saveDataToPost(array(
 	 * Il valore in questo caso sarà sempre la chiave che è stata mappata con il metodo `mapColumns`.
 	 */
 	'custom_post_meta' => array(
-		'original_title_meta' => 'original_title',
+		'year_meta' => 'anno',
 		/*
 		 * Si può definire anche con un sotto array formato sempre da `chiave` => `valore`. Il valore
-		 * funziona sempre come visto sopra.
+		 * funziona come visto sopra.
 		 * In questo caso però il tutto verrà serializzato automaticamente da Wordpress.
-		 * La chiave
+		 * Se la chiave non viene specificata, verrà preso il nome mappato dal campo valore.
 		 */
 		'other_data_meta' => array(
-			'directed' => 'regia',
 			'cast',
-			'genere',
-			'year' => 'anno'
+			'genre' => 'genere',
+		),
+	),
+));
+```
+
+Per chiarezza, ecco un esempio:
+```csv
+Titolo #1;2001;Attore #1, Attore #2, Attore #3;Thriller
+Titolo #2;2012;Attore #4, Attore #5;Drammatico
+```
+
+```php
+$args = array(
+	'titolo' => 1,
+	'anno' => 2,
+	'cast' => array(
+		'col' => 3,
+		'cell_separator' => ',',
+	),
+	'genere' => 4,
+);
+
+$icfw->mapColumns($args);
+```
+
+Risultato:
+```php
+Array
+(
+    [0] => Array
+        (
+            [titolo] => Titolo #1
+            [anno] => 2001
+            [cast] => Attore #1, Attore #2, Attore #3
+            [genere] => Thriller
+        )
+
+    [1] => Array
+        (
+            [titolo] => Titolo #2
+            [anno] => 2012
+            [cast] => Attore #4, Attore #5
+            [genere] => Drammatico
+        )
+
+)
+```
+
+Salvo su Database:
+```php
+$icfw->saveDataToPost(array(
+	'wp_insert_post' => array(
+		'post_title' => 'titolo',
+		'post_status' => 'publish',
+	),
+	'custom_post_meta' => array(
+		'year_meta' => 'anno',
+		'other_data_meta' => array(
+			'cast',
+			'genre' => 'genere',
 		),
 	),
 ));
